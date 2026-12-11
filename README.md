@@ -1,4 +1,4 @@
-# nvlddmkm-tdr-patch
+# nvidia-nvlddmkm-tdr-patch
 
 > 修 NVIDIA RTX 50 系显卡驱动 `nvlddmkm.sys` 的 DDI 分派缺陷，消除 TDR 复位风暴引发的蓝屏（0x116 / 0x119 / 0x113 / 0xD1 / 0x133）
 
