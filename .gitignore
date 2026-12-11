@@ -1,0 +1,48 @@
+# ===== 逆向工作区 (1.5 G, 本地复查用, 不发布) =====
+# 970M  Ghidra 反编译 .c
+decompiled/
+# 504M  zword 逆向数据库
+store/
+# 23M   Windows 内核符号
+pdb/
+# dump 裸输出
+dumps/
+decomp/
+tmp/
+
+# ===== 逆向中间数据 =====
+# 670K  地址表
+_addr_list.json
+# 14K   逆向锚点
+anchors.json
+
+# ===== 驱动二进制 (NVIDIA 版权 + 超 GitHub 100MiB 限制) =====
+# 别人克隆后跑 apply_patches_p7.py 自己生成
+patch/
+backup/
+
+# ===== 本机证书 (每台机器自己建, 不分发) =====
+*.cer
+*.pfx
+*.p12
+
+# ===== Python =====
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# ===== 运行时产物 =====
+*.log
+boot_verify.log
+live.dmp
+*.dmp
+
+# ===== 编辑器 / 系统 =====
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store
